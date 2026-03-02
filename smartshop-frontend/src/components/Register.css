@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+.tesla-wrapper {
+  height: 100vh;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tesla-card {
+  width: 380px;
+  padding: 50px;
+  background: #111;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+  transition: 0.4s ease;
+}
+
+.tesla-card:hover {
+  transform: translateY(-4px);
+}
+
+.tesla-logo {
+  font-size: 22px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.tesla-subtitle {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 35px;
+}
+
+.tesla-card input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  background: #000;
+  border: 1px solid #333;
+  border-radius: 6px;
+  color: white;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.tesla-card input:focus {
+  outline: none;
+  border: 1px solid white;
+}
+
+.tesla-card button {
+  width: 100%;
+  padding: 14px;
+  background: white;
+  color: black;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tesla-card button:hover {
+  background: #ddd;
+}
+
+.tesla-link {
+  margin-top: 25px;
+  font-size: 13px;
+  color: #777;
+}
+
+.tesla-link span {
+  margin-left: 6px;
+  cursor: pointer;
+  color: white;
+  font-weight: 500;
+}
+
+.tesla-link span:hover {
+  text-decoration: underline;
+}

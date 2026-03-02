@@ -1,0 +1,302 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  background: #0f172a;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  overflow-x: hidden;
+  color: #f1f5f9;
+}
+
+/* =========================================
+   LAYOUT
+========================================= */
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.sidebar {
+  width: 240px;
+  background: linear-gradient(180deg, #111827, #0f172a);
+  padding: 30px 20px;
+  box-shadow: 4px 0 25px rgba(0, 0, 0, 0.4);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: #3b82f6;
+  text-align: center;
+}
+
+.sidebar nav a {
+  display: block;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  color: #cbd5e1;
+}
+
+.sidebar nav a:hover {
+  background: #1e293b;
+  color: white;
+}
+
+.sidebar nav a.active {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  font-weight: 600;
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.main {
+  flex: 1;
+  padding: 40px;
+  background: linear-gradient(135deg, #0f172a, #111827);
+  min-height: 100vh;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.admin-badge {
+  background: #3b82f6;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+/* =========================================
+   STATS CARDS
+========================================= */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.stat-card {
+  background: linear-gradient(145deg, #1e293b, #0f172a);
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  transition: 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-card h4 {
+  color: #94a3b8;
+  margin-bottom: 10px;
+}
+
+.stat-card p {
+  font-size: 26px;
+  font-weight: bold;
+  color: #3b82f6;
+}
+
+/* =========================================
+   TABLE CARD (Commandes / Produits)
+========================================= */
+
+.table-card {
+  background: linear-gradient(145deg, #1e293b, #0f172a);
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+  margin-top: 30px;
+  backdrop-filter: blur(6px);
+}
+
+.table-card h2 {
+  margin-bottom: 25px;
+  font-size: 22px;
+  color: #3b82f6;
+  font-weight: 600;
+}
+
+/* =========================================
+   TABLE STYLE
+========================================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+thead {
+  background: #0f172a;
+}
+
+th {
+  text-align: left;
+  padding: 16px;
+  font-weight: 600;
+  color: #60a5fa;
+  font-size: 14px;
+  border-bottom: 1px solid #334155;
+}
+
+td {
+  padding: 16px;
+  border-bottom: 1px solid #334155;
+  font-size: 14px;
+  color: #e2e8f0;
+}
+
+tr {
+  transition: 0.3s ease;
+}
+
+tr:hover {
+  background: rgba(59, 130, 246, 0.08);
+  transform: scale(1.01);
+}
+
+/* =========================================
+   ADMIN FORM (Ajout Produit)
+========================================= */
+
+.admin-form {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.admin-form input,
+.admin-form select,
+.table-card input,
+.table-card select {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  background: #0f172a;
+  color: white;
+  min-width: 150px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.admin-form input:focus,
+.admin-form select:focus,
+.table-card input:focus,
+.table-card select:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #3b82f6;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+button {
+  padding: 9px 15px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+  font-size: 13px;
+}
+
+button.approve {
+  background: linear-gradient(135deg, #16a34a, #22c55e);
+  color: white;
+}
+
+button.approve:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.5);
+}
+
+button.reject {
+  background: linear-gradient(135deg, #f59e0b, #fbbf24);
+  color: white;
+}
+
+button.reject:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(251, 191, 36, 0.5);
+}
+
+button.danger {
+  background: linear-gradient(135deg, #dc2626, #ef4444);
+  color: white;
+}
+
+button.danger:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.5);
+}
+
+/* =========================================
+   BADGES
+========================================= */
+
+.status {
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.role.admin {
+  color: #facc15;
+  font-weight: bold;
+}
+
+.role.user {
+  color: #60a5fa;
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+.main::-webkit-scrollbar {
+  width: 6px;
+}
+
+.main::-webkit-scrollbar-thumb {
+  background: #3b82f6;
+  border-radius: 4px;
+}

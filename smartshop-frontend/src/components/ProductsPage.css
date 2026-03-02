@@ -1,0 +1,224 @@
+/* ===== GLOBAL ===== */
+
+.products-layout {
+  min-height: 100vh;
+  padding: 60px 8%;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #fff;
+}
+
+/* ===== HEADER ===== */
+
+.products-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.products-header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.products-header p {
+  opacity: 0.7;
+  font-size: 14px;
+}
+
+/* ===== FILTER ===== */
+
+.products-topbar select {
+  padding: 12px 20px;
+  border-radius: 40px;
+  border: none;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(15px);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.products-topbar select:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* ===== ADMIN FORM ===== */
+
+.admin-product-form {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 60px;
+  padding: 30px;
+  border-radius: 25px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+.admin-product-form input,
+.admin-product-form select {
+  padding: 12px 15px;
+  border-radius: 20px;
+  border: none;
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+.admin-product-form input:focus,
+.admin-product-form select:focus {
+  outline: none;
+  background: rgba(255,255,255,0.2);
+}
+
+.add-btn {
+  background: linear-gradient(135deg, #3b82f6, #6366f1);
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  color: white;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.add-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(59,130,246,0.5);
+}
+
+/* ===== GRID ===== */
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+/* ===== CARD GLASS ===== */
+
+.product-card {
+  position: relative;
+  border-radius: 30px;
+  padding: 25px;
+  background: rgba(255,255,255,0.07);
+  backdrop-filter: blur(25px);
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: 0.5s ease;
+  overflow: hidden;
+  box-shadow: 0 25px 70px rgba(0,0,0,0.4);
+}
+
+.product-card:hover {
+  transform: translateY(-15px) scale(1.02);
+  box-shadow: 0 35px 80px rgba(0,0,0,0.6);
+}
+
+/* subtle glow */
+
+.product-card::after {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  top: -50%;
+  left: -50%;
+  background: radial-gradient(circle, rgba(255,255,255,0.1), transparent);
+  pointer-events: none;
+}
+
+/* ===== IMAGE ===== */
+
+.product-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  transition: 0.5s;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.08);
+}
+
+/* ===== TEXT ===== */
+
+.product-content h3 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.category {
+  opacity: 0.7;
+  font-size: 13px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 5px;
+}
+
+.stock {
+  font-size: 13px;
+  opacity: 0.6;
+  margin-top: 3px;
+}
+
+/* ===== BUTTONS ===== */
+
+.product-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.cart-btn {
+  flex: 1;
+  background: linear-gradient(135deg, #10b981, #059669);
+  border: none;
+  padding: 10px;
+  border-radius: 30px;
+  color: white;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.cart-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 30px rgba(16,185,129,0.4);
+}
+
+.edit-btn {
+  background: rgba(255,255,255,0.1);
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  transform: scale(1.05);
+}
+
+.out-btn {
+  background: rgba(255,255,255,0.2);
+  border: none;
+  padding: 10px;
+  border-radius: 30px;
+  color: white;
+}
